@@ -73,7 +73,7 @@ Nova is new, and its installer doesn’t have a publisher certificate yet, so Wi
 | **Windows** | 11, or 10 version 1809 and later, 64-bit |
 | **Recommended** | A graphics card with 8 GB of memory |
 | **Minimum** | A graphics card with 5 GB of memory, or 16 GB of RAM without one (slower) |
-| **Storage** | About 8 GB. Most of it downloads during setup |
+| **Storage** | About 8 GB, on the drive you choose. Most of it downloads during setup |
 
 ## Privacy
 
